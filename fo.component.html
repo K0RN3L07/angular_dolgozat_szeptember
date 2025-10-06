@@ -1,0 +1,14 @@
+<h1>Országok</h1>
+
+<table>
+    <th>Név</th>
+    <th>Főváros</th>
+    <th>Népesség</th>
+    <ng-container *ngFor="let orszag of orszagok">
+        <tr>
+            <td>{{orszag.name}}</td>
+            <td>{{orszag.capital}}</td>
+            <td>{{orszag.pop}}</td>
+        </tr>
+    </ng-container>
+</table>
